@@ -51,10 +51,14 @@
     {
       "ym": "2026-11",
       "users": 63
+    },
+    {
+      "ym": "2026-12",
+      "users": 6
     }
   ],
-  "total_users": 199,
-  "today": "2026-12-01",
+  "total_users": 205,
+  "today": "2026-12-02",
   "today_users": 6,
-  "generated_at": "2026-12-01T12:36:46.596968Z"
+  "generated_at": "2026-12-02T11:23:20.477723Z"
 }
