@@ -10,7 +10,7 @@
     },
     {
       "ym": "2025-10",
-      "users": 2
+      "users": 1
     },
     {
       "ym": "2025-11",
@@ -54,11 +54,11 @@
     },
     {
       "ym": "2026-12",
-      "users": 40
+      "users": 43
     }
   ],
-  "total_users": 232,
-  "today": "2026-12-29",
-  "today_users": 3,
-  "generated_at": "2026-12-29T23:58:39.155884Z"
+  "total_users": 234,
+  "today": "2026-12-30",
+  "today_users": 2,
+  "generated_at": "2026-12-30T04:51:19.729288Z"
 }
